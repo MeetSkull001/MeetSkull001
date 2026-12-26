@@ -1,0 +1,436 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 210" width="960" height="210" role="img" aria-labelledby="title desc">
+<title id="title">Contribution snake</title>
+<desc id="desc">A neon snake crosses a calendar with 2 contributions across 1 active day. Colored squares refill after each bite.</desc>
+<defs>
+  <radialGradient id="aura"><stop stop-color="#648fff" stop-opacity=".55"/><stop offset="1" stop-color="#384cfc" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="32" x2="928"><stop stop-color="#70b4ff"/><stop offset=".6" stop-color="#4367ee"/><stop offset="1" stop-color="#aa70ff"/></linearGradient>
+  <rect id="tile" x="-6.5" y="-6.5" width="13" height="13" rx="3"/>
+  <path id="heart" d="M2 0h4v2h2V0h4v2h2v5h-2v2h-2v2H8v2H6v-2H4V9H2V7H0V2h2Z"/>
+  <path id="skull" fill-rule="evenodd" d="M4 0h10v2h2v2h2v8h-3v4h-3v-3h-2v3H8v-3H6v3H3v-4H0V4h2V2h2ZM3 5v4h4V5Zm8 0v4h4V5Z"/>
+</defs>
+<style>
+@keyframes run{0.0000%{transform:translate(22.53px,55.53px) rotate(-45deg)}0.2564%{transform:translate(27.80px,54.00px) rotate(0deg)}3.5897%{transform:translate(116.20px,54.00px) rotate(0deg)}3.8462%{transform:translate(121.47px,55.53px) rotate(45deg)}4.1026%{transform:translate(123.00px,60.80px) rotate(90deg)}5.5128%{transform:translate(123.00px,98.20px) rotate(90deg)}5.7692%{transform:translate(124.53px,103.47px) rotate(45deg)}6.0256%{transform:translate(129.80px,105.00px) rotate(0deg)}10.6410%{transform:translate(252.20px,105.00px) rotate(0deg)}10.8974%{transform:translate(257.47px,103.47px) rotate(-45deg)}11.1538%{transform:translate(259.00px,98.20px) rotate(-90deg)}12.5641%{transform:translate(259.00px,60.80px) rotate(-90deg)}12.8205%{transform:translate(260.53px,55.53px) rotate(-45deg)}13.0769%{transform:translate(265.80px,54.00px) rotate(0deg)}16.4103%{transform:translate(354.20px,54.00px) rotate(0deg)}16.6667%{transform:translate(359.47px,55.53px) rotate(45deg)}16.9231%{transform:translate(361.00px,60.80px) rotate(90deg)}18.3333%{transform:translate(361.00px,98.20px) rotate(90deg)}18.5897%{transform:translate(362.53px,103.47px) rotate(45deg)}18.8462%{transform:translate(367.80px,105.00px) rotate(0deg)}24.7436%{transform:translate(524.20px,105.00px) rotate(0deg)}25.0000%{transform:translate(529.47px,103.47px) rotate(-45deg)}25.2564%{transform:translate(531.00px,98.20px) rotate(-90deg)}26.6667%{transform:translate(531.00px,60.80px) rotate(-90deg)}26.9231%{transform:translate(532.53px,55.53px) rotate(-45deg)}27.1795%{transform:translate(537.80px,54.00px) rotate(0deg)}31.1538%{transform:translate(643.20px,54.00px) rotate(0deg)}31.4103%{transform:translate(648.47px,55.53px) rotate(45deg)}31.6667%{transform:translate(650.00px,60.80px) rotate(90deg)}33.0769%{transform:translate(650.00px,98.20px) rotate(90deg)}33.3333%{transform:translate(651.53px,103.47px) rotate(45deg)}33.5897%{transform:translate(656.80px,105.00px) rotate(0deg)}37.5641%{transform:translate(762.20px,105.00px) rotate(0deg)}37.8205%{transform:translate(767.47px,103.47px) rotate(-45deg)}38.0769%{transform:translate(769.00px,98.20px) rotate(-90deg)}39.4872%{transform:translate(769.00px,60.80px) rotate(-90deg)}39.7436%{transform:translate(770.53px,55.53px) rotate(-45deg)}40.0000%{transform:translate(775.80px,54.00px) rotate(0deg)}42.6923%{transform:translate(847.20px,54.00px) rotate(0deg)}42.9487%{transform:translate(852.47px,55.53px) rotate(45deg)}43.2051%{transform:translate(854.00px,60.80px) rotate(90deg)}44.6154%{transform:translate(854.00px,98.20px) rotate(90deg)}44.8718%{transform:translate(855.53px,103.47px) rotate(45deg)}45.1282%{transform:translate(860.80px,105.00px) rotate(0deg)}47.1795%{transform:translate(915.20px,105.00px) rotate(0deg)}47.4359%{transform:translate(920.47px,103.47px) rotate(-45deg)}47.6923%{transform:translate(922.00px,98.20px) rotate(-90deg)}49.1026%{transform:translate(922.00px,60.80px) rotate(-90deg)}49.3590%{transform:translate(923.53px,55.53px) rotate(-45deg)}49.6154%{transform:translate(928.80px,54.00px) rotate(0deg)}49.7436%{transform:translate(932.20px,54.00px) rotate(0deg)}50.0000%{transform:translate(937.47px,55.53px) rotate(45deg)}50.2564%{transform:translate(939.00px,60.80px) rotate(90deg)}53.5897%{transform:translate(939.00px,149.20px) rotate(90deg)}53.8462%{transform:translate(937.47px,154.47px) rotate(135deg)}54.1026%{transform:translate(932.20px,156.00px) rotate(180deg)}58.0769%{transform:translate(826.80px,156.00px) rotate(180deg)}58.3333%{transform:translate(821.53px,154.47px) rotate(225deg)}58.5897%{transform:translate(820.00px,149.20px) rotate(270deg)}59.3590%{transform:translate(820.00px,128.80px) rotate(270deg)}59.6154%{transform:translate(818.47px,123.53px) rotate(225deg)}59.8718%{transform:translate(813.20px,122.00px) rotate(180deg)}63.8462%{transform:translate(707.80px,122.00px) rotate(180deg)}64.1026%{transform:translate(702.53px,123.53px) rotate(135deg)}64.3590%{transform:translate(701.00px,128.80px) rotate(90deg)}65.1282%{transform:translate(701.00px,149.20px) rotate(90deg)}65.3846%{transform:translate(699.47px,154.47px) rotate(135deg)}65.6410%{transform:translate(694.20px,156.00px) rotate(180deg)}68.9744%{transform:translate(605.80px,156.00px) rotate(180deg)}69.2308%{transform:translate(600.53px,154.47px) rotate(225deg)}69.4872%{transform:translate(599.00px,149.20px) rotate(270deg)}70.2564%{transform:translate(599.00px,128.80px) rotate(270deg)}70.5128%{transform:translate(597.47px,123.53px) rotate(225deg)}70.7692%{transform:translate(592.20px,122.00px) rotate(180deg)}74.7436%{transform:translate(486.80px,122.00px) rotate(180deg)}75.0000%{transform:translate(481.53px,123.53px) rotate(135deg)}75.2564%{transform:translate(480.00px,128.80px) rotate(90deg)}76.0256%{transform:translate(480.00px,149.20px) rotate(90deg)}76.2821%{transform:translate(478.47px,154.47px) rotate(135deg)}76.5385%{transform:translate(473.20px,156.00px) rotate(180deg)}82.4359%{transform:translate(316.80px,156.00px) rotate(180deg)}82.6923%{transform:translate(311.53px,154.47px) rotate(225deg)}82.9487%{transform:translate(310.00px,149.20px) rotate(270deg)}83.7179%{transform:translate(310.00px,128.80px) rotate(270deg)}83.9744%{transform:translate(308.47px,123.53px) rotate(225deg)}84.2308%{transform:translate(303.20px,122.00px) rotate(180deg)}87.5641%{transform:translate(214.80px,122.00px) rotate(180deg)}87.8205%{transform:translate(209.53px,123.53px) rotate(135deg)}88.0769%{transform:translate(208.00px,128.80px) rotate(90deg)}88.8462%{transform:translate(208.00px,149.20px) rotate(90deg)}89.1026%{transform:translate(206.47px,154.47px) rotate(135deg)}89.3590%{transform:translate(201.20px,156.00px) rotate(180deg)}93.3333%{transform:translate(95.80px,156.00px) rotate(180deg)}93.5897%{transform:translate(90.53px,154.47px) rotate(225deg)}93.8462%{transform:translate(89.00px,149.20px) rotate(270deg)}94.6154%{transform:translate(89.00px,128.80px) rotate(270deg)}94.8718%{transform:translate(87.47px,123.53px) rotate(225deg)}95.1282%{transform:translate(82.20px,122.00px) rotate(180deg)}97.1795%{transform:translate(27.80px,122.00px) rotate(180deg)}97.4359%{transform:translate(22.53px,120.47px) rotate(225deg)}97.6923%{transform:translate(21.00px,115.20px) rotate(270deg)}99.7436%{transform:translate(21.00px,60.80px) rotate(270deg)}100%{transform:translate(22.53px,55.53px) rotate(315deg)}}
+@keyframes bite{0%,100%{opacity:1}0.4167%,18%{opacity:0}22%{opacity:1}}
+@keyframes beacon{0%{transform:scale(.65);opacity:1}100%{transform:scale(1.45);opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.runner{animation:run 19.50000s linear infinite}
+.food{animation:bite 19.50000s linear infinite}
+.pulse{animation:beacon 1.65s ease-out infinite}
+}
+</style>
+<rect x=".5" y=".5" width="959" height="209" rx="21" fill="#080b17" stroke="#212942"/>
+<path d="M532 24h303M32 185h896" stroke="url(#rail)" stroke-opacity=".3"/>
+<use xlink:href="#skull" x="32" y="16" fill="#82baff"/>
+<text x="67" y="30" font-family="monospace" font-size="18" fill="#a5c3ff" letter-spacing="1">CONTRIBUTIONS   /   DEC 2025 – DEC 2026</text>
+<g fill="#a484ff"><use xlink:href="#heart" x="865" y="18"/><use xlink:href="#heart" x="889" y="18"/><use xlink:href="#heart" x="913" y="18"/></g>
+<path d="M32 185h50m796 0h50" stroke="url(#rail)" stroke-width="3" stroke-linecap="round"/>
+<path d="M453 189l5-8m6 8 5-8m6 8 5-8m6 8 5-8m6 8 5-8" stroke="#6476bf" stroke-width="3"/>
+<g fill="#19223a">
+<use xlink:href="#tile" x="38.00" y="54.00"/>
+<use xlink:href="#tile" x="38.00" y="71.00"/>
+<use xlink:href="#tile" x="38.00" y="88.00"/>
+<use xlink:href="#tile" x="38.00" y="105.00"/>
+<use xlink:href="#tile" x="38.00" y="122.00"/>
+<use xlink:href="#tile" x="38.00" y="139.00"/>
+<use xlink:href="#tile" x="38.00" y="156.00"/>
+<use xlink:href="#tile" x="55.00" y="54.00"/>
+<use xlink:href="#tile" x="55.00" y="71.00"/>
+<use xlink:href="#tile" x="55.00" y="88.00"/>
+<use xlink:href="#tile" x="55.00" y="105.00"/>
+<use xlink:href="#tile" x="55.00" y="122.00"/>
+<use xlink:href="#tile" x="55.00" y="139.00"/>
+<use xlink:href="#tile" x="55.00" y="156.00"/>
+<use xlink:href="#tile" x="72.00" y="54.00"/>
+<use xlink:href="#tile" x="72.00" y="71.00"/>
+<use xlink:href="#tile" x="72.00" y="88.00"/>
+<use xlink:href="#tile" x="72.00" y="105.00"/>
+<use xlink:href="#tile" x="72.00" y="122.00"/>
+<use xlink:href="#tile" x="72.00" y="139.00"/>
+<use xlink:href="#tile" x="72.00" y="156.00"/>
+<use xlink:href="#tile" x="89.00" y="54.00"/>
+<use xlink:href="#tile" x="89.00" y="71.00"/>
+<use xlink:href="#tile" x="89.00" y="88.00"/>
+<use xlink:href="#tile" x="89.00" y="105.00"/>
+<use xlink:href="#tile" x="89.00" y="122.00"/>
+<use xlink:href="#tile" x="89.00" y="139.00"/>
+<use xlink:href="#tile" x="89.00" y="156.00"/>
+<use xlink:href="#tile" x="106.00" y="54.00"/>
+<use xlink:href="#tile" x="106.00" y="71.00"/>
+<use xlink:href="#tile" x="106.00" y="88.00"/>
+<use xlink:href="#tile" x="106.00" y="105.00"/>
+<use xlink:href="#tile" x="106.00" y="122.00"/>
+<use xlink:href="#tile" x="106.00" y="139.00"/>
+<use xlink:href="#tile" x="106.00" y="156.00"/>
+<use xlink:href="#tile" x="123.00" y="54.00"/>
+<use xlink:href="#tile" x="123.00" y="71.00"/>
+<use xlink:href="#tile" x="123.00" y="88.00"/>
+<use xlink:href="#tile" x="123.00" y="105.00"/>
+<use xlink:href="#tile" x="123.00" y="122.00"/>
+<use xlink:href="#tile" x="123.00" y="139.00"/>
+<use xlink:href="#tile" x="123.00" y="156.00"/>
+<use xlink:href="#tile" x="140.00" y="54.00"/>
+<use xlink:href="#tile" x="140.00" y="71.00"/>
+<use xlink:href="#tile" x="140.00" y="88.00"/>
+<use xlink:href="#tile" x="140.00" y="105.00"/>
+<use xlink:href="#tile" x="140.00" y="122.00"/>
+<use xlink:href="#tile" x="140.00" y="139.00"/>
+<use xlink:href="#tile" x="140.00" y="156.00"/>
+<use xlink:href="#tile" x="157.00" y="54.00"/>
+<use xlink:href="#tile" x="157.00" y="71.00"/>
+<use xlink:href="#tile" x="157.00" y="88.00"/>
+<use xlink:href="#tile" x="157.00" y="105.00"/>
+<use xlink:href="#tile" x="157.00" y="122.00"/>
+<use xlink:href="#tile" x="157.00" y="139.00"/>
+<use xlink:href="#tile" x="157.00" y="156.00"/>
+<use xlink:href="#tile" x="174.00" y="54.00"/>
+<use xlink:href="#tile" x="174.00" y="71.00"/>
+<use xlink:href="#tile" x="174.00" y="88.00"/>
+<use xlink:href="#tile" x="174.00" y="105.00"/>
+<use xlink:href="#tile" x="174.00" y="122.00"/>
+<use xlink:href="#tile" x="174.00" y="139.00"/>
+<use xlink:href="#tile" x="174.00" y="156.00"/>
+<use xlink:href="#tile" x="191.00" y="54.00"/>
+<use xlink:href="#tile" x="191.00" y="71.00"/>
+<use xlink:href="#tile" x="191.00" y="88.00"/>
+<use xlink:href="#tile" x="191.00" y="105.00"/>
+<use xlink:href="#tile" x="191.00" y="122.00"/>
+<use xlink:href="#tile" x="191.00" y="139.00"/>
+<use xlink:href="#tile" x="191.00" y="156.00"/>
+<use xlink:href="#tile" x="208.00" y="54.00"/>
+<use xlink:href="#tile" x="208.00" y="71.00"/>
+<use xlink:href="#tile" x="208.00" y="88.00"/>
+<use xlink:href="#tile" x="208.00" y="105.00"/>
+<use xlink:href="#tile" x="208.00" y="122.00"/>
+<use xlink:href="#tile" x="208.00" y="139.00"/>
+<use xlink:href="#tile" x="208.00" y="156.00"/>
+<use xlink:href="#tile" x="225.00" y="54.00"/>
+<use xlink:href="#tile" x="225.00" y="71.00"/>
+<use xlink:href="#tile" x="225.00" y="88.00"/>
+<use xlink:href="#tile" x="225.00" y="105.00"/>
+<use xlink:href="#tile" x="225.00" y="122.00"/>
+<use xlink:href="#tile" x="225.00" y="139.00"/>
+<use xlink:href="#tile" x="225.00" y="156.00"/>
+<use xlink:href="#tile" x="242.00" y="54.00"/>
+<use xlink:href="#tile" x="242.00" y="71.00"/>
+<use xlink:href="#tile" x="242.00" y="88.00"/>
+<use xlink:href="#tile" x="242.00" y="105.00"/>
+<use xlink:href="#tile" x="242.00" y="122.00"/>
+<use xlink:href="#tile" x="242.00" y="139.00"/>
+<use xlink:href="#tile" x="242.00" y="156.00"/>
+<use xlink:href="#tile" x="259.00" y="54.00"/>
+<use xlink:href="#tile" x="259.00" y="71.00"/>
+<use xlink:href="#tile" x="259.00" y="88.00"/>
+<use xlink:href="#tile" x="259.00" y="105.00"/>
+<use xlink:href="#tile" x="259.00" y="122.00"/>
+<use xlink:href="#tile" x="259.00" y="139.00"/>
+<use xlink:href="#tile" x="259.00" y="156.00"/>
+<use xlink:href="#tile" x="276.00" y="54.00"/>
+<use xlink:href="#tile" x="276.00" y="71.00"/>
+<use xlink:href="#tile" x="276.00" y="88.00"/>
+<use xlink:href="#tile" x="276.00" y="105.00"/>
+<use xlink:href="#tile" x="276.00" y="122.00"/>
+<use xlink:href="#tile" x="276.00" y="139.00"/>
+<use xlink:href="#tile" x="276.00" y="156.00"/>
+<use xlink:href="#tile" x="293.00" y="54.00"/>
+<use xlink:href="#tile" x="293.00" y="71.00"/>
+<use xlink:href="#tile" x="293.00" y="88.00"/>
+<use xlink:href="#tile" x="293.00" y="105.00"/>
+<use xlink:href="#tile" x="293.00" y="122.00"/>
+<use xlink:href="#tile" x="293.00" y="139.00"/>
+<use xlink:href="#tile" x="293.00" y="156.00"/>
+<use xlink:href="#tile" x="310.00" y="54.00"/>
+<use xlink:href="#tile" x="310.00" y="71.00"/>
+<use xlink:href="#tile" x="310.00" y="88.00"/>
+<use xlink:href="#tile" x="310.00" y="105.00"/>
+<use xlink:href="#tile" x="310.00" y="122.00"/>
+<use xlink:href="#tile" x="310.00" y="139.00"/>
+<use xlink:href="#tile" x="310.00" y="156.00"/>
+<use xlink:href="#tile" x="327.00" y="54.00"/>
+<use xlink:href="#tile" x="327.00" y="71.00"/>
+<use xlink:href="#tile" x="327.00" y="88.00"/>
+<use xlink:href="#tile" x="327.00" y="105.00"/>
+<use xlink:href="#tile" x="327.00" y="122.00"/>
+<use xlink:href="#tile" x="327.00" y="139.00"/>
+<use xlink:href="#tile" x="327.00" y="156.00"/>
+<use xlink:href="#tile" x="344.00" y="54.00"/>
+<use xlink:href="#tile" x="344.00" y="71.00"/>
+<use xlink:href="#tile" x="344.00" y="88.00"/>
+<use xlink:href="#tile" x="344.00" y="105.00"/>
+<use xlink:href="#tile" x="344.00" y="122.00"/>
+<use xlink:href="#tile" x="344.00" y="139.00"/>
+<use xlink:href="#tile" x="344.00" y="156.00"/>
+<use xlink:href="#tile" x="361.00" y="54.00"/>
+<use xlink:href="#tile" x="361.00" y="71.00"/>
+<use xlink:href="#tile" x="361.00" y="88.00"/>
+<use xlink:href="#tile" x="361.00" y="105.00"/>
+<use xlink:href="#tile" x="361.00" y="122.00"/>
+<use xlink:href="#tile" x="361.00" y="139.00"/>
+<use xlink:href="#tile" x="361.00" y="156.00"/>
+<use xlink:href="#tile" x="378.00" y="54.00"/>
+<use xlink:href="#tile" x="378.00" y="71.00"/>
+<use xlink:href="#tile" x="378.00" y="88.00"/>
+<use xlink:href="#tile" x="378.00" y="105.00"/>
+<use xlink:href="#tile" x="378.00" y="122.00"/>
+<use xlink:href="#tile" x="378.00" y="139.00"/>
+<use xlink:href="#tile" x="378.00" y="156.00"/>
+<use xlink:href="#tile" x="395.00" y="54.00"/>
+<use xlink:href="#tile" x="395.00" y="71.00"/>
+<use xlink:href="#tile" x="395.00" y="88.00"/>
+<use xlink:href="#tile" x="395.00" y="105.00"/>
+<use xlink:href="#tile" x="395.00" y="122.00"/>
+<use xlink:href="#tile" x="395.00" y="139.00"/>
+<use xlink:href="#tile" x="395.00" y="156.00"/>
+<use xlink:href="#tile" x="412.00" y="54.00"/>
+<use xlink:href="#tile" x="412.00" y="71.00"/>
+<use xlink:href="#tile" x="412.00" y="88.00"/>
+<use xlink:href="#tile" x="412.00" y="105.00"/>
+<use xlink:href="#tile" x="412.00" y="122.00"/>
+<use xlink:href="#tile" x="412.00" y="139.00"/>
+<use xlink:href="#tile" x="412.00" y="156.00"/>
+<use xlink:href="#tile" x="429.00" y="54.00"/>
+<use xlink:href="#tile" x="429.00" y="71.00"/>
+<use xlink:href="#tile" x="429.00" y="88.00"/>
+<use xlink:href="#tile" x="429.00" y="105.00"/>
+<use xlink:href="#tile" x="429.00" y="122.00"/>
+<use xlink:href="#tile" x="429.00" y="139.00"/>
+<use xlink:href="#tile" x="429.00" y="156.00"/>
+<use xlink:href="#tile" x="446.00" y="54.00"/>
+<use xlink:href="#tile" x="446.00" y="71.00"/>
+<use xlink:href="#tile" x="446.00" y="88.00"/>
+<use xlink:href="#tile" x="446.00" y="105.00"/>
+<use xlink:href="#tile" x="446.00" y="122.00"/>
+<use xlink:href="#tile" x="446.00" y="139.00"/>
+<use xlink:href="#tile" x="446.00" y="156.00"/>
+<use xlink:href="#tile" x="463.00" y="54.00"/>
+<use xlink:href="#tile" x="463.00" y="71.00"/>
+<use xlink:href="#tile" x="463.00" y="88.00"/>
+<use xlink:href="#tile" x="463.00" y="105.00"/>
+<use xlink:href="#tile" x="463.00" y="122.00"/>
+<use xlink:href="#tile" x="463.00" y="139.00"/>
+<use xlink:href="#tile" x="463.00" y="156.00"/>
+<use xlink:href="#tile" x="480.00" y="54.00"/>
+<use xlink:href="#tile" x="480.00" y="71.00"/>
+<use xlink:href="#tile" x="480.00" y="88.00"/>
+<use xlink:href="#tile" x="480.00" y="105.00"/>
+<use xlink:href="#tile" x="480.00" y="122.00"/>
+<use xlink:href="#tile" x="480.00" y="139.00"/>
+<use xlink:href="#tile" x="480.00" y="156.00"/>
+<use xlink:href="#tile" x="497.00" y="54.00"/>
+<use xlink:href="#tile" x="497.00" y="71.00"/>
+<use xlink:href="#tile" x="497.00" y="88.00"/>
+<use xlink:href="#tile" x="497.00" y="105.00"/>
+<use xlink:href="#tile" x="497.00" y="122.00"/>
+<use xlink:href="#tile" x="497.00" y="139.00"/>
+<use xlink:href="#tile" x="497.00" y="156.00"/>
+<use xlink:href="#tile" x="514.00" y="54.00"/>
+<use xlink:href="#tile" x="514.00" y="71.00"/>
+<use xlink:href="#tile" x="514.00" y="88.00"/>
+<use xlink:href="#tile" x="514.00" y="105.00"/>
+<use xlink:href="#tile" x="514.00" y="122.00"/>
+<use xlink:href="#tile" x="514.00" y="139.00"/>
+<use xlink:href="#tile" x="514.00" y="156.00"/>
+<use xlink:href="#tile" x="531.00" y="54.00"/>
+<use xlink:href="#tile" x="531.00" y="71.00"/>
+<use xlink:href="#tile" x="531.00" y="88.00"/>
+<use xlink:href="#tile" x="531.00" y="105.00"/>
+<use xlink:href="#tile" x="531.00" y="122.00"/>
+<use xlink:href="#tile" x="531.00" y="139.00"/>
+<use xlink:href="#tile" x="531.00" y="156.00"/>
+<use xlink:href="#tile" x="548.00" y="54.00"/>
+<use xlink:href="#tile" x="548.00" y="71.00"/>
+<use xlink:href="#tile" x="548.00" y="88.00"/>
+<use xlink:href="#tile" x="548.00" y="105.00"/>
+<use xlink:href="#tile" x="548.00" y="122.00"/>
+<use xlink:href="#tile" x="548.00" y="139.00"/>
+<use xlink:href="#tile" x="548.00" y="156.00"/>
+<use xlink:href="#tile" x="565.00" y="54.00"/>
+<use xlink:href="#tile" x="565.00" y="71.00"/>
+<use xlink:href="#tile" x="565.00" y="88.00"/>
+<use xlink:href="#tile" x="565.00" y="105.00"/>
+<use xlink:href="#tile" x="565.00" y="122.00"/>
+<use xlink:href="#tile" x="565.00" y="139.00"/>
+<use xlink:href="#tile" x="565.00" y="156.00"/>
+<use xlink:href="#tile" x="582.00" y="54.00"/>
+<use xlink:href="#tile" x="582.00" y="71.00"/>
+<use xlink:href="#tile" x="582.00" y="88.00"/>
+<use xlink:href="#tile" x="582.00" y="105.00"/>
+<use xlink:href="#tile" x="582.00" y="122.00"/>
+<use xlink:href="#tile" x="582.00" y="139.00"/>
+<use xlink:href="#tile" x="582.00" y="156.00"/>
+<use xlink:href="#tile" x="599.00" y="54.00"/>
+<use xlink:href="#tile" x="599.00" y="71.00"/>
+<use xlink:href="#tile" x="599.00" y="88.00"/>
+<use xlink:href="#tile" x="599.00" y="105.00"/>
+<use xlink:href="#tile" x="599.00" y="122.00"/>
+<use xlink:href="#tile" x="599.00" y="139.00"/>
+<use xlink:href="#tile" x="599.00" y="156.00"/>
+<use xlink:href="#tile" x="616.00" y="54.00"/>
+<use xlink:href="#tile" x="616.00" y="71.00"/>
+<use xlink:href="#tile" x="616.00" y="88.00"/>
+<use xlink:href="#tile" x="616.00" y="105.00"/>
+<use xlink:href="#tile" x="616.00" y="122.00"/>
+<use xlink:href="#tile" x="616.00" y="139.00"/>
+<use xlink:href="#tile" x="616.00" y="156.00"/>
+<use xlink:href="#tile" x="633.00" y="54.00"/>
+<use xlink:href="#tile" x="633.00" y="71.00"/>
+<use xlink:href="#tile" x="633.00" y="88.00"/>
+<use xlink:href="#tile" x="633.00" y="105.00"/>
+<use xlink:href="#tile" x="633.00" y="122.00"/>
+<use xlink:href="#tile" x="633.00" y="139.00"/>
+<use xlink:href="#tile" x="633.00" y="156.00"/>
+<use xlink:href="#tile" x="650.00" y="54.00"/>
+<use xlink:href="#tile" x="650.00" y="71.00"/>
+<use xlink:href="#tile" x="650.00" y="88.00"/>
+<use xlink:href="#tile" x="650.00" y="105.00"/>
+<use xlink:href="#tile" x="650.00" y="122.00"/>
+<use xlink:href="#tile" x="650.00" y="139.00"/>
+<use xlink:href="#tile" x="650.00" y="156.00"/>
+<use xlink:href="#tile" x="667.00" y="54.00"/>
+<use xlink:href="#tile" x="667.00" y="71.00"/>
+<use xlink:href="#tile" x="667.00" y="88.00"/>
+<use xlink:href="#tile" x="667.00" y="105.00"/>
+<use xlink:href="#tile" x="667.00" y="122.00"/>
+<use xlink:href="#tile" x="667.00" y="139.00"/>
+<use xlink:href="#tile" x="667.00" y="156.00"/>
+<use xlink:href="#tile" x="684.00" y="54.00"/>
+<use xlink:href="#tile" x="684.00" y="71.00"/>
+<use xlink:href="#tile" x="684.00" y="88.00"/>
+<use xlink:href="#tile" x="684.00" y="105.00"/>
+<use xlink:href="#tile" x="684.00" y="122.00"/>
+<use xlink:href="#tile" x="684.00" y="139.00"/>
+<use xlink:href="#tile" x="684.00" y="156.00"/>
+<use xlink:href="#tile" x="701.00" y="54.00"/>
+<use xlink:href="#tile" x="701.00" y="71.00"/>
+<use xlink:href="#tile" x="701.00" y="88.00"/>
+<use xlink:href="#tile" x="701.00" y="105.00"/>
+<use xlink:href="#tile" x="701.00" y="122.00"/>
+<use xlink:href="#tile" x="701.00" y="139.00"/>
+<use xlink:href="#tile" x="701.00" y="156.00"/>
+<use xlink:href="#tile" x="718.00" y="54.00"/>
+<use xlink:href="#tile" x="718.00" y="71.00"/>
+<use xlink:href="#tile" x="718.00" y="88.00"/>
+<use xlink:href="#tile" x="718.00" y="105.00"/>
+<use xlink:href="#tile" x="718.00" y="122.00"/>
+<use xlink:href="#tile" x="718.00" y="139.00"/>
+<use xlink:href="#tile" x="718.00" y="156.00"/>
+<use xlink:href="#tile" x="735.00" y="54.00"/>
+<use xlink:href="#tile" x="735.00" y="71.00"/>
+<use xlink:href="#tile" x="735.00" y="88.00"/>
+<use xlink:href="#tile" x="735.00" y="105.00"/>
+<use xlink:href="#tile" x="735.00" y="122.00"/>
+<use xlink:href="#tile" x="735.00" y="139.00"/>
+<use xlink:href="#tile" x="735.00" y="156.00"/>
+<use xlink:href="#tile" x="752.00" y="54.00"/>
+<use xlink:href="#tile" x="752.00" y="71.00"/>
+<use xlink:href="#tile" x="752.00" y="88.00"/>
+<use xlink:href="#tile" x="752.00" y="105.00"/>
+<use xlink:href="#tile" x="752.00" y="122.00"/>
+<use xlink:href="#tile" x="752.00" y="139.00"/>
+<use xlink:href="#tile" x="752.00" y="156.00"/>
+<use xlink:href="#tile" x="769.00" y="54.00"/>
+<use xlink:href="#tile" x="769.00" y="71.00"/>
+<use xlink:href="#tile" x="769.00" y="88.00"/>
+<use xlink:href="#tile" x="769.00" y="105.00"/>
+<use xlink:href="#tile" x="769.00" y="122.00"/>
+<use xlink:href="#tile" x="769.00" y="139.00"/>
+<use xlink:href="#tile" x="769.00" y="156.00"/>
+<use xlink:href="#tile" x="786.00" y="54.00"/>
+<use xlink:href="#tile" x="786.00" y="71.00"/>
+<use xlink:href="#tile" x="786.00" y="88.00"/>
+<use xlink:href="#tile" x="786.00" y="105.00"/>
+<use xlink:href="#tile" x="786.00" y="122.00"/>
+<use xlink:href="#tile" x="786.00" y="139.00"/>
+<use xlink:href="#tile" x="786.00" y="156.00"/>
+<use xlink:href="#tile" x="803.00" y="54.00"/>
+<use xlink:href="#tile" x="803.00" y="71.00"/>
+<use xlink:href="#tile" x="803.00" y="88.00"/>
+<use xlink:href="#tile" x="803.00" y="105.00"/>
+<use xlink:href="#tile" x="803.00" y="122.00"/>
+<use xlink:href="#tile" x="803.00" y="139.00"/>
+<use xlink:href="#tile" x="803.00" y="156.00"/>
+<use xlink:href="#tile" x="820.00" y="54.00"/>
+<use xlink:href="#tile" x="820.00" y="71.00"/>
+<use xlink:href="#tile" x="820.00" y="88.00"/>
+<use xlink:href="#tile" x="820.00" y="105.00"/>
+<use xlink:href="#tile" x="820.00" y="122.00"/>
+<use xlink:href="#tile" x="820.00" y="139.00"/>
+<use xlink:href="#tile" x="820.00" y="156.00"/>
+<use xlink:href="#tile" x="837.00" y="54.00"/>
+<use xlink:href="#tile" x="837.00" y="71.00"/>
+<use xlink:href="#tile" x="837.00" y="88.00"/>
+<use xlink:href="#tile" x="837.00" y="105.00"/>
+<use xlink:href="#tile" x="837.00" y="122.00"/>
+<use xlink:href="#tile" x="837.00" y="139.00"/>
+<use xlink:href="#tile" x="837.00" y="156.00"/>
+<use xlink:href="#tile" x="854.00" y="54.00"/>
+<use xlink:href="#tile" x="854.00" y="71.00"/>
+<use xlink:href="#tile" x="854.00" y="88.00"/>
+<use xlink:href="#tile" x="854.00" y="105.00"/>
+<use xlink:href="#tile" x="854.00" y="122.00"/>
+<use xlink:href="#tile" x="854.00" y="139.00"/>
+<use xlink:href="#tile" x="854.00" y="156.00"/>
+<use xlink:href="#tile" x="871.00" y="54.00"/>
+<use xlink:href="#tile" x="871.00" y="71.00"/>
+<use xlink:href="#tile" x="871.00" y="88.00"/>
+<use xlink:href="#tile" x="871.00" y="105.00"/>
+<use xlink:href="#tile" x="871.00" y="122.00"/>
+<use xlink:href="#tile" x="871.00" y="139.00"/>
+<use xlink:href="#tile" x="871.00" y="156.00"/>
+<use xlink:href="#tile" x="888.00" y="54.00"/>
+<use xlink:href="#tile" x="888.00" y="71.00"/>
+<use xlink:href="#tile" x="888.00" y="88.00"/>
+<use xlink:href="#tile" x="888.00" y="105.00"/>
+<use xlink:href="#tile" x="888.00" y="122.00"/>
+<use xlink:href="#tile" x="888.00" y="139.00"/>
+<use xlink:href="#tile" x="888.00" y="156.00"/>
+<use xlink:href="#tile" x="905.00" y="54.00"/>
+<use xlink:href="#tile" x="905.00" y="71.00"/>
+<use xlink:href="#tile" x="905.00" y="88.00"/>
+<use xlink:href="#tile" x="905.00" y="105.00"/>
+<use xlink:href="#tile" x="905.00" y="122.00"/>
+<use xlink:href="#tile" x="905.00" y="139.00"/>
+<use xlink:href="#tile" x="905.00" y="156.00"/>
+<use xlink:href="#tile" x="922.00" y="54.00"/>
+<use xlink:href="#tile" x="922.00" y="71.00"/>
+<use xlink:href="#tile" x="922.00" y="88.00"/>
+<use xlink:href="#tile" x="922.00" y="105.00"/>
+<use xlink:href="#tile" x="922.00" y="122.00"/>
+<use xlink:href="#tile" x="922.00" y="139.00"/>
+<use xlink:href="#tile" x="922.00" y="156.00"/>
+</g>
+<polygon points="21.00,54.00 38.00,54.00 55.00,54.00 72.00,54.00 89.00,54.00 106.00,54.00 123.00,54.00 123.00,71.00 123.00,88.00 123.00,105.00 140.00,105.00 157.00,105.00 174.00,105.00 191.00,105.00 208.00,105.00 225.00,105.00 242.00,105.00 259.00,105.00 259.00,88.00 259.00,71.00 259.00,54.00 276.00,54.00 293.00,54.00 310.00,54.00 327.00,54.00 344.00,54.00 361.00,54.00 361.00,71.00 361.00,88.00 361.00,105.00 378.00,105.00 395.00,105.00 412.00,105.00 429.00,105.00 446.00,105.00 463.00,105.00 480.00,105.00 497.00,105.00 514.00,105.00 531.00,105.00 531.00,88.00 531.00,71.00 531.00,54.00 548.00,54.00 565.00,54.00 582.00,54.00 599.00,54.00 616.00,54.00 633.00,54.00 650.00,54.00 650.00,71.00 650.00,88.00 650.00,105.00 667.00,105.00 684.00,105.00 701.00,105.00 718.00,105.00 735.00,105.00 752.00,105.00 769.00,105.00 769.00,88.00 769.00,71.00 769.00,54.00 786.00,54.00 803.00,54.00 820.00,54.00 837.00,54.00 854.00,54.00 854.00,71.00 854.00,88.00 854.00,105.00 871.00,105.00 888.00,105.00 905.00,105.00 922.00,105.00 922.00,88.00 922.00,71.00 922.00,54.00 939.00,54.00 939.00,71.00 939.00,88.00 939.00,105.00 939.00,122.00 939.00,139.00 939.00,156.00 922.00,156.00 905.00,156.00 888.00,156.00 871.00,156.00 854.00,156.00 837.00,156.00 820.00,156.00 820.00,139.00 820.00,122.00 803.00,122.00 786.00,122.00 769.00,122.00 752.00,122.00 735.00,122.00 718.00,122.00 701.00,122.00 701.00,139.00 701.00,156.00 684.00,156.00 667.00,156.00 650.00,156.00 633.00,156.00 616.00,156.00 599.00,156.00 599.00,139.00 599.00,122.00 582.00,122.00 565.00,122.00 548.00,122.00 531.00,122.00 514.00,122.00 497.00,122.00 480.00,122.00 480.00,139.00 480.00,156.00 463.00,156.00 446.00,156.00 429.00,156.00 412.00,156.00 395.00,156.00 378.00,156.00 361.00,156.00 344.00,156.00 327.00,156.00 310.00,156.00 310.00,139.00 310.00,122.00 293.00,122.00 276.00,122.00 259.00,122.00 242.00,122.00 225.00,122.00 208.00,122.00 208.00,139.00 208.00,156.00 191.00,156.00 174.00,156.00 157.00,156.00 140.00,156.00 123.00,156.00 106.00,156.00 89.00,156.00 89.00,139.00 89.00,122.00 72.00,122.00 55.00,122.00 38.00,122.00 21.00,122.00 21.00,105.00 21.00,88.00 21.00,71.00" fill="none" stroke="#3e5076" stroke-width="2.3" stroke-linecap="round" stroke-dasharray=".05 16.9500"/>
+<g class="food" transform="translate(922.00 88.00)" style="animation-delay:-14.62500s">
+<circle r="30" fill="url(#aura)"/><circle class="pulse" r="12" stroke="#78e9ff" stroke-width="1.4" fill="none"/>
+<use xlink:href="#tile" fill="#6adfff"/></g>
+<g class="runner" transform="translate(293.00 54.00) rotate(0)" style="animation-delay:-2.75000s"><circle r="12.36" fill="url(#aura)"/><rect x="-4.12" y="-4.12" width="8.24" height="8.24" rx="2.31" fill="#673db1"/>
+</g>
+<g class="runner" transform="translate(310.00 54.00) rotate(0)" style="animation-delay:-2.87500s"><circle r="13.62" fill="url(#aura)"/><rect x="-4.54" y="-4.54" width="9.08" height="9.08" rx="2.54" fill="#7847cb"/>
+</g>
+<g class="runner" transform="translate(327.00 54.00) rotate(0)" style="animation-delay:-3.00000s"><circle r="14.88" fill="url(#aura)"/><rect x="-4.96" y="-4.96" width="9.92" height="9.92" rx="2.78" fill="#915cea"/>
+</g>
+<g class="runner" transform="translate(344.00 54.00) rotate(0)" style="animation-delay:-3.12500s"><circle r="16.14" fill="url(#aura)"/><rect x="-5.38" y="-5.38" width="10.76" height="10.76" rx="3.01" fill="#a074ff"/>
+</g>
+<g class="runner" transform="translate(361.00 54.00) rotate(90)" style="animation-delay:-3.25000s"><circle r="17.40" fill="url(#aura)"/><rect x="-5.80" y="-5.80" width="11.60" height="11.60" rx="3.25" fill="#9861ff"/>
+</g>
+<g class="runner" transform="translate(361.00 71.00) rotate(90)" style="animation-delay:-3.37500s"><circle r="18.66" fill="url(#aura)"/><rect x="-6.22" y="-6.22" width="12.44" height="12.44" rx="3.48" fill="#815aff"/>
+</g>
+<g class="runner" transform="translate(361.00 88.00) rotate(90)" style="animation-delay:-3.50000s"><circle r="19.92" fill="url(#aura)"/><rect x="-6.64" y="-6.64" width="13.28" height="13.28" rx="3.72" fill="#6c5bff"/>
+</g>
+<g class="runner" transform="translate(361.00 105.00) rotate(0)" style="animation-delay:-3.62500s"><circle r="21.18" fill="url(#aura)"/><rect x="-7.06" y="-7.06" width="14.12" height="14.12" rx="3.95" fill="#6067ff"/>
+</g>
+<g class="runner" transform="translate(378.00 105.00) rotate(0)" style="animation-delay:-3.75000s"><circle r="21.60" fill="url(#aura)"/><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="4.03" fill="#517aff"/>
+</g>
+<g class="runner" transform="translate(395.00 105.00) rotate(0)" style="animation-delay:-3.87500s"><circle r="21.60" fill="url(#aura)"/><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="4.03" fill="#4e95ff"/>
+</g>
+<g class="runner" transform="translate(412.00 105.00) rotate(0)" style="animation-delay:-4.00000s"><circle r="21.60" fill="url(#aura)"/><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="4.03" fill="#43aeff"/>
+</g>
+<g class="runner" transform="translate(429.00 105.00) rotate(0)" style="animation-delay:-4.12500s"><circle r="21.60" fill="url(#aura)"/><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="4.03" fill="#4ac8ff"/>
+</g>
+<g class="runner" transform="translate(446.00 105.00) rotate(0)" style="animation-delay:-4.25000s"><circle r="21.60" fill="url(#aura)"/><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="4.03" fill="#61dfff"/>
+</g>
+<g class="runner" transform="translate(463.00 105.00) rotate(0)" style="animation-delay:-4.37500s"><circle r="21.60" fill="url(#aura)"/><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="4.03" fill="#92f5ff"/>
+</g>
+<g class="runner" transform="translate(480.00 105.00) rotate(0)" style="animation-delay:-4.50000s"><circle r="26.10" fill="url(#aura)"/><rect x="-8.70" y="-8.70" width="17.40" height="17.40" rx="4.87" fill="#e5ffff"/>
+<g fill="#0c1536"><circle cx="3.4" cy="-3.6" r="2.15"/><circle cx="3.4" cy="3.6" r="2.15"/></g>
+</g>
+</svg>

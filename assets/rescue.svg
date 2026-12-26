@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 246" width="960" height="246" role="img" aria-labelledby="t d">
+<title id="t">Delivery NDR Rescue</title><desc id="d">A second shot at a missed delivery. Reschedule, fix an address or call in a human.</desc>
+<defs><clipPath id="mask"><rect width="960" height="246" rx="20"/></clipPath></defs>
+<style>text{font-family:"Helvetica Neue",Arial,sans-serif}.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#mask)">
+<radialGradient id="bg" cx="0.82" cy=".5" r=".47" gradientTransform="translate(0 -0.6) scale(1 2.2)"><stop offset="0%" stop-color="#1f42ae" stop-opacity="1"/><stop offset="100%" stop-color="#080c1d" stop-opacity="1"/></radialGradient>
+<rect x="0" y="0" width="960" height="246" rx="0" fill="url(#bg)" />
+<rect x="0.7" y="0.7" width="958.6" height="244.6" rx="20" fill="none" stroke="#293459" stroke-width="1.4"/>
+<style>@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}.bob{animation:bob 5s ease-in-out infinite}@keyframes send{to{stroke-dashoffset:-60}}.send{animation:send 3s linear infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:pulse 3.2s ease-in-out infinite}</style>
+<text x="38" y="46" font-size="17" font-weight="600" fill="#77edff" class="mono" letter-spacing="1.6">01   /   LOGISTICS     +     CHAT</text>
+<text x="35" y="106" font-size="49" font-weight="700" fill="#f7f9ff" letter-spacing="-1.9">Delivery NDR Rescue</text>
+<text x="38" y="155" font-size="25" font-weight="400" fill="#c3d3ee" >A second shot at a missed delivery.</text>
+<text x="38" y="189" font-size="25" font-weight="400" fill="#c3d3ee" >Reschedule, fix an address or call in a human.</text>
+<path fill="none" d="M894 48h28v28M922 48l-29 29" stroke="#d4e5ff" stroke-width="3.4"/>
+<g opacity=".26" stroke="#819aff" fill="none">
+<path fill="none" d="M630 151l-210 105M630 151l210 105" />
+<path fill="none" d="M670 151l-210 105M670 151l210 105" />
+<path fill="none" d="M710 151l-210 105M710 151l210 105" />
+<path fill="none" d="M750 151l-210 105M750 151l210 105" />
+<path fill="none" d="M790 151l-210 105M790 151l210 105" />
+<path fill="none" d="M830 151l-210 105M830 151l210 105" />
+<path fill="none" d="M870 151l-210 105M870 151l210 105" />
+<path fill="none" d="M910 151l-210 105M910 151l210 105" />
+<path fill="none" d="M950 151l-210 105M950 151l210 105" />
+</g>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(633 91) scale(1.45)" class="pulse"/>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(827 39) scale(1.6)" class="pulse"/>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(669 49) scale(0.9)" class="pulse"/>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(887 168) scale(1.8)" class="pulse"/>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(853 196) scale(1)" class="pulse"/>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(644 194) scale(1.4)" class="pulse"/>
+<path fill="#77edff" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3Z" transform="translate(709 216) scale(0.8)" class="pulse"/>
+<path fill="none" d="M584 161q0 -19 59 -30l85 -19m67 40 99 -38q27 -11 48 3l39 22" stroke="#67ddff" stroke-dasharray="9 6" stroke-width="3" class="send"/>
+<ellipse cx="763" cy="195" rx="81" ry="12" fill="#081559" opacity=".66"/><g class="bob">
+<linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#dbffff" stop-opacity="1"/><stop offset="100%" stop-color="#72baff" stop-opacity="1"/></linearGradient>
+<linearGradient id="left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#689bff" stop-opacity="1"/><stop offset="100%" stop-color="#2048de" stop-opacity="1"/></linearGradient>
+<linearGradient id="right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#334dcf" stop-opacity="1"/><stop offset="100%" stop-color="#081f80" stop-opacity="1"/></linearGradient>
+<g stroke="#9bdcff" stroke-width="2.5" stroke-linejoin="round">
+<path fill="url(#lid)" d="M686 79l76 -36 76 36 -76 37Z" />
+<path fill="url(#left)" d="M686 79l76 37v87l-76 -38Z" />
+<path fill="url(#right)" d="M762 116l76 -37v86l-76 38Z" />
+</g>
+<path fill="#4668ed" d="M715 65l19 -9 76 37 -19 9Z" />
+<path fill="#6ceeff" d="M791 102l19 -9v37l-10 -3 -9 11Z" />
+<path fill="#c0f9ff" d="M698 124l38 19v29l-38 -19Z" />
+<path fill="none" d="M703 132.0v16" stroke="#192f91" stroke-width="1"/>
+<path fill="none" d="M706 133.5v16" stroke="#192f91" stroke-width="2"/>
+<path fill="none" d="M710 135.5v16" stroke="#192f91" stroke-width="2"/>
+<path fill="none" d="M713 137.0v16" stroke="#192f91" stroke-width="1"/>
+<path fill="none" d="M718 139.5v16" stroke="#192f91" stroke-width="2"/>
+<path fill="none" d="M722 141.5v16" stroke="#192f91" stroke-width="2"/>
+<path fill="none" d="M725 143.0v16" stroke="#192f91" stroke-width="1"/>
+<path fill="none" d="M729 145.0v16" stroke="#192f91" stroke-width="1"/>
+</g>
+</g></svg>

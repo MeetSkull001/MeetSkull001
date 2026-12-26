@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 151" width="960" height="151" role="img" aria-labelledby="t d">
+<title id="t">In the repos</title><desc id="d">Python, JavaScript, Flask, SQLite, HTML and CSS.</desc>
+<defs><clipPath id="mask"><rect width="960" height="151" rx="20"/></clipPath></defs>
+<style>text{font-family:"Helvetica Neue",Arial,sans-serif}.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#mask)">
+<g transform="translate(0 0)">
+<rect x="1" y="1" width="148" height="148" rx="18" fill="#0a1024" stroke="#273150" stroke-width="1.6"/>
+<text x="75" y="124" font-size="23" font-weight="500" fill="#f7f9ff" text-anchor="middle">Python</text>
+<g stroke="#77edff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0 75 60)">
+<path fill="none" d="M46 70V52Q46 46 52 46H76M61 46V37Q61 31 67 31H83Q89 31 89 37V52Q89 58 82 58H67Q57 58 57 68V74H51Q46 74 46 70Z" />
+<rect x="67" y="36" width="4" height="4" rx="2" fill="#77edff" stroke="none"/>
+</g>
+<g transform="rotate(180 75 60)">
+<path fill="none" d="M46 70V52Q46 46 52 46H76M61 46V37Q61 31 67 31H83Q89 31 89 37V52Q89 58 82 58H67Q57 58 57 68V74H51Q46 74 46 70Z" />
+<rect x="67" y="36" width="4" height="4" rx="2" fill="#77edff" stroke="none"/>
+</g>
+</g></g>
+<g transform="translate(162 0)">
+<rect x="1" y="1" width="148" height="148" rx="18" fill="#0a1024" stroke="#273150" stroke-width="1.6"/>
+<text x="75" y="124" font-size="23" font-weight="500" fill="#f7f9ff" text-anchor="middle">JavaScript</text>
+<g stroke="#ffe27b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="47" y="32" width="56" height="56" rx="5" fill="none" />
+<text x="96" y="80" font-size="29" font-weight="700" fill="#ffe27b" text-anchor="end" stroke="none">JS</text>
+</g></g>
+<g transform="translate(324 0)">
+<rect x="1" y="1" width="148" height="148" rx="18" fill="#0a1024" stroke="#273150" stroke-width="1.6"/>
+<text x="75" y="124" font-size="23" font-weight="500" fill="#f7f9ff" text-anchor="middle">Flask</text>
+<g stroke="#bdd8ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" d="M61 31H89M66 32V52L48 80Q45 87 54 87H96Q105 87 102 80L84 52V32M59 63Q67 59 75 63T92 63M66 76h1M81 71h1" />
+</g></g>
+<g transform="translate(486 0)">
+<rect x="1" y="1" width="148" height="148" rx="18" fill="#0a1024" stroke="#273150" stroke-width="1.6"/>
+<text x="75" y="124" font-size="23" font-weight="500" fill="#f7f9ff" text-anchor="middle">SQLite</text>
+<g stroke="#83bfff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="75" cy="40" rx="24" ry="10"/>
+<path fill="none" d="M51 40V78C51 91 99 91 99 78V40M51 53C51 66 99 66 99 53M51 66C51 79 99 79 99 66" />
+</g></g>
+<g transform="translate(648 0)">
+<rect x="1" y="1" width="148" height="148" rx="18" fill="#0a1024" stroke="#273150" stroke-width="1.6"/>
+<text x="75" y="124" font-size="23" font-weight="500" fill="#f7f9ff" text-anchor="middle">HTML</text>
+<g stroke="#ff926f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" d="M49 31H101L96 81L75 88L54 81Z" />
+<path fill="none" d="M86 45H63L64 58H85L84 71L75 74L66 71" />
+</g></g>
+<g transform="translate(810 0)">
+<rect x="1" y="1" width="148" height="148" rx="18" fill="#0a1024" stroke="#273150" stroke-width="1.6"/>
+<text x="75" y="124" font-size="23" font-weight="500" fill="#f7f9ff" text-anchor="middle">CSS</text>
+<g stroke="#b699ff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path fill="none" d="M49 31H101L96 81L75 88L54 81Z" />
+<path fill="none" d="M63 45H87L85 58H65M85 58L84 71L75 74L66 71" />
+</g></g>
+</g></svg>

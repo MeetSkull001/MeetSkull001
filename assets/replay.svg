@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="960" height="216" role="img" aria-labelledby="t d">
+<title id="t">Two yeses. One booking.</title><desc id="d">A mock chat in Delivery NDR Rescue. The customer requests tomorrow morning, changes to evening and confirms twice. Just one booking is recorded.</desc>
+<defs><clipPath id="mask"><rect width="960" height="216" rx="20"/></clipPath></defs>
+<style>text{font-family:"Helvetica Neue",Arial,sans-serif}.mono{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#mask)">
+<radialGradient id="bg" cx="0.65" cy=".5" r=".47" gradientTransform="translate(0 -0.6) scale(1 2.2)"><stop offset="0%" stop-color="#182664" stop-opacity="1"/><stop offset="100%" stop-color="#080c1d" stop-opacity="1"/></radialGradient>
+<rect x="0" y="0" width="960" height="216" rx="0" fill="url(#bg)" />
+<rect x="0.7" y="0.7" width="958.6" height="214.6" rx="20" fill="none" stroke="#293459" stroke-width="1.4"/>
+<style>@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}.bob{animation:bob 5s ease-in-out infinite}@keyframes send{to{stroke-dashoffset:-60}}.send{animation:send 3s linear infinite}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:pulse 3.2s ease-in-out infinite}</style>
+<style>@keyframes show{0%,6%{opacity:0;transform:translateY(7px)}11%,92%{opacity:1;transform:translateY(0)}98%,100%{opacity:0;transform:translateY(0)}}@media(prefers-reduced-motion:no-preference){.msg{animation:show 12s ease-in-out infinite}}</style>
+<path d="M568 20V196" stroke="#445999" stroke-dasharray="5 6"/>
+<circle cx="38" cy="34" r="6" fill="#6af2cd" class="pulse"/>
+<text x="56" y="41" font-size="18" font-weight="600" fill="#b9c8ee" class="mono" letter-spacing="2">RESCUE  /  CHAT REPLAY</text>
+<g class="msg" style="animation-delay:-3.8s">
+<rect x="31" y="63" width="165" height="51" rx="20" fill="#222e57" />
+<text x="113.5" y="97" font-size="26" font-weight="500" fill="#f7f9ff" text-anchor="middle">kal subah</text>
+</g>
+<g class="msg" style="animation-delay:-3.19s">
+<rect x="210" y="63" width="261" height="51" rx="20" fill="#222e57" />
+<text x="340.5" y="97" font-size="26" font-weight="500" fill="#f7f9ff" text-anchor="middle">actually, evening</text>
+</g>
+<g class="msg" style="animation-delay:-2.58s">
+<rect x="31" y="128" width="86" height="51" rx="20" fill="#344dd4" />
+<text x="74.0" y="162" font-size="26" font-weight="500" fill="#f7f9ff" text-anchor="middle">yes</text>
+</g>
+<g class="msg" style="animation-delay:-1.9699999999999998s">
+<rect x="130" y="128" width="86" height="51" rx="20" fill="#344dd4" />
+<text x="173.0" y="162" font-size="26" font-weight="500" fill="#f7f9ff" text-anchor="middle">yes</text>
+</g>
+<path fill="none" d="M242 154H487Q505 154 505 136V126Q505 108 523 108H608m-10 -9l10 9 -10 9" stroke="#78cfff" stroke-width="3" stroke-dasharray="6 6" class="send"/>
+<g class="msg" style="animation-delay:-1.15s">
+<text x="650" y="55" font-size="17" font-weight="600" fill="#77edff" class="mono" letter-spacing="2">MOCK RESULT</text>
+<text x="646" y="114" font-size="48" font-weight="700" fill="#f7f9ff" letter-spacing="-2">1 booking</text>
+<text x="649" y="158" font-size="24" font-weight="400" fill="#b9c8ee" >tomorrow evening</text>
+<path fill="none" d="M867 99l8 8 18 -20" stroke="#6bffd6" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g></svg>

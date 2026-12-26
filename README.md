@@ -1,0 +1,49 @@
+<p><img src="./assets/hero.svg" width="100%" alt="Nishant Kaushik · @MeetSkull001 · I build chat tools. A pixel skull codes by a lake under a ringed moon."></p>
+
+## ⌁ whoami
+
+i’m **Nishant Kaushik**. i build chat interfaces in **Python and JavaScript** for people who send one thought in four messages.
+
+it’s me. i’m people.
+
+<p><img src="./assets/replay.svg" width="100%" alt="A mock delivery chat. The customer says kal subah (tomorrow morning), changes it to evening, then sends yes twice. One booking is recorded for tomorrow evening."></p>
+
+the second `yes` is a retry. it shouldn’t summon a second courier. [i tested that.](https://github.com/MeetSkull001/Delivery-NDR-Rescue/blob/77467acfa0bc2b48255a9246255b1ea3cf40620f/docs/verification.md)
+
+## ◈ select a build
+
+<a href="https://github.com/MeetSkull001/Delivery-NDR-Rescue"><img src="./assets/rescue.svg" width="100%" alt="Open Delivery NDR Rescue, a multilingual prototype for rescheduling deliveries, fixing addresses and handing chats to a human."></a>
+
+[**Delivery NDR Rescue ↗**](https://github.com/MeetSkull001/Delivery-NDR-Rescue) · Python, SQLite, JavaScript  
+A mock delivery desk for English, Hinglish, Hindi and Tamil. [61 tests passed, including a 300-case replay.](https://github.com/MeetSkull001/Delivery-NDR-Rescue/blob/77467acfa0bc2b48255a9246255b1ea3cf40620f/docs/verification.md)
+
+<a href="https://github.com/MeetSkull001/PCOS-DETECTION-USING-AI-CHAT-BOT"><img src="./assets/pcos.svg" width="100%" alt="Open the PCOS chatbot, a question-answering prototype built with sentence embeddings."></a>
+
+[**PCOS chatbot ↗**](https://github.com/MeetSkull001/PCOS-DETECTION-USING-AI-CHAT-BOT) · Python, Flask, Mistral  
+I used cosine similarity to match different ways of asking a PCOS question to the same topic.
+
+## ⌘ behind the chat
+
+<p><img src="./assets/stack.svg" width="100%" alt="Tools in these projects — Python, JavaScript, Flask, SQLite, HTML and CSS."></p>
+
+<p><img src="./assets/languages.svg" width="100%" alt="Code size by language and combined star count for the two featured repositories. Python is the largest share."></p>
+
+## ✦ feed the snake
+
+<p><img src="./assets/snake.svg" width="100%" alt="A neon snake follows my rolling GitHub contribution calendar and eats the active squares."></p>
+
+<details>
+<summary>inspect the save file</summary>
+
+The snake knows where every square is before it moves. [Here’s the route planner.](./scripts/snake.py)
+
+One day I’ll teach it to lose gracefully.
+
+</details>
+
+<p align="center">
+  <a href="mailto:nishantkaushik8653@gmail.com"><strong>say hi ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/MeetSkull001?tab=repositories">all repos ↗</a>
+</p>
+
+<p><img src="./assets/footer.svg" width="100%" alt="double texts welcome."></p>
