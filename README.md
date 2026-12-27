@@ -17,10 +17,11 @@ the second `yes` is a retry. it shouldn’t summon a second courier. [i tested t
 [**Delivery NDR Rescue ↗**](https://github.com/MeetSkull001/Delivery-NDR-Rescue) · Python, SQLite, JavaScript  
 A mock delivery desk for English, Hinglish, Hindi and Tamil. [61 tests passed, including a 300-case replay.](https://github.com/MeetSkull001/Delivery-NDR-Rescue/blob/77467acfa0bc2b48255a9246255b1ea3cf40620f/docs/verification.md)
 
-<a href="https://github.com/MeetSkull001/PCOS-DETECTION-USING-AI-CHAT-BOT"><img src="./assets/pcos.svg" width="100%" alt="Open the PCOS chatbot, a question-answering prototype built with sentence embeddings."></a>
+<a href="https://meetskull001.github.io/PCOS-DETECTION-USING-AI-CHAT-BOT/"><img src="./assets/ovaguide.svg" width="100%" alt="Try OvaGuide, a PCOS education site with private search and optional AI answers."></a>
 
-[**PCOS chatbot ↗**](https://github.com/MeetSkull001/PCOS-DETECTION-USING-AI-CHAT-BOT) · Python, Flask, Mistral  
-I used cosine similarity to match different ways of asking a PCOS question to the same topic.
+[**Try OvaGuide ↗**](https://meetskull001.github.io/PCOS-DETECTION-USING-AI-CHAT-BOT/) · [Source code](https://github.com/MeetSkull001/PCOS-DETECTION-USING-AI-CHAT-BOT) · Python, JavaScript, Ministral 8B
+
+i built two ways to ask about PCOS. search the guide on your device, or choose **Send to Mistral** for a generated reply with links to the sources. when the model hits its limit, the guide still works.
 
 ## ⌘ behind the chat
 
