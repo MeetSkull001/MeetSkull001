@@ -2,13 +2,15 @@
 
 ## ⌁ whoami
 
-i’m **Nishant Kaushik**. i build chat interfaces in **Python and JavaScript** for people who send one thought in four messages.
+i’m **Nishant Kaushik**. i build chat tools in **Python and JavaScript**. my favorite part is figuring out what happens after someone hits send.
 
-it’s me. i’m people.
+or hits it twice.
 
 <p><img src="./assets/replay.svg" width="100%" alt="A mock delivery chat. The customer says kal subah (tomorrow morning), changes it to evening, then sends yes twice. One booking is recorded for tomorrow evening."></p>
 
-the second `yes` is a retry. it shouldn’t summon a second courier. [i tested that.](https://github.com/MeetSkull001/Delivery-NDR-Rescue/blob/77467acfa0bc2b48255a9246255b1ea3cf40620f/docs/verification.md)
+in **Delivery NDR Rescue**, two `yes` messages still mean one booking. [i wrote a test for the double texters.](https://github.com/MeetSkull001/Delivery-NDR-Rescue/blob/77467acfa0bc2b48255a9246255b1ea3cf40620f/docs/verification.md)
+
+with [**OvaGuide**](https://meetskull001.github.io/PCOS-DETECTION-USING-AI-CHAT-BOT/), i got interested in what happens *before* send. should a health question even leave your device? by default, it stays in your browser. you decide when to ask **Ministral 8B**.
 
 ## ◈ select a build
 
